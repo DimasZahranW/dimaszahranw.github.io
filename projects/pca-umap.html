@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#191a1a">
+    <title>Perbandingan PCA dan UMAP pada HDBSCAN — Dimas Zahran Wicaksana</title>
+    <meta name="description" content="Membandingkan dua metode reduksi dimensi untuk pemetaan segmen pipa.">
+    <link rel="stylesheet" href="../assets/style.css">
+  </head>
+  <body>
+    <a class="skip" href="#main">Lewati navigasi</a>
+    <header>
+      <div class="wrap nav">
+        <a class="brand" href="../index.html#profil" aria-label="Dimas Zahran Wicaksana, profil">
+          <span class="monogram" aria-hidden="true">dw<span>.</span>
+          </span>
+          <span>Dimas Zahran W.</span>
+        </a>
+        <nav aria-label="Navigasi utama">
+          <a href="../index.html#profil">Profil</a>
+          <a href="../index.html#work">Work Experience</a>
+          <a href="../index.html#projects">Projects</a>
+          <a class="navcontact" href="../index.html#contact">Contact Me</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <section class="casehead">
+        <div class="wrap casewrap">
+          <a href="../index.html#projects" class="back">Semua proyek</a>
+          <p class="kicker">Universitas Islam Indonesia · Skripsi</p>
+          <h1>Perbandingan PCA dan UMAP pada HDBSCAN</h1>
+          <p class="lead">Membandingkan dua metode reduksi dimensi untuk pemetaan segmen pipa.</p>
+          <ul class="tags">
+            <li>PCA</li>
+            <li>UMAP</li>
+            <li>HDBSCAN</li>
+          </ul>
+        </div>
+      </section>
+      <div class="wrap casebody">
+        <article>
+          <h2>Pertanyaan proyek</h2>
+          <p>Metode reduksi dimensi mana yang menghasilkan pemisahan kelompok lebih jelas ketika dipasangkan dengan HDBSCAN?</p>
+          <h2>Kontribusi saya</h2>
+          <p>Saya membandingkan PCA dan UMAP pada 589 observasi dengan 15 variabel. Setelah menerapkan HDBSCAN pada masing-masing hasil reduksi, saya mengevaluasi kualitas klaster menggunakan Silhouette Coefficient.</p>
+          <h2>Hasil</h2>
+          <p>Pada data penelitian ini, UMAP menghasilkan skor Silhouette 0,832 dan PCA 0,662. HDBSCAN pada hasil reduksi UMAP mengidentifikasi empat kelompok segmen dengan karakteristik berbeda.</p>
+        </article>
+        <div class="gallery">
+          <figure>
+            <a href="../assets/hdbscan.webp" aria-label="Perbesar gambar. Visualisasi hasil HDBSCAN pada data sektor pipa.">
+              <img class="" src="../assets/hdbscan.webp" alt="Visualisasi hasil HDBSCAN pada data sektor pipa." decoding="async" loading="lazy">
+            </a>
+            <figcaption>Visualisasi hasil HDBSCAN pada data sektor pipa.</figcaption>
+          </figure>
+          <figure>
+            <a href="../assets/silhouette.webp" aria-label="Perbesar gambar. Ringkasan evaluasi kualitas klaster.">
+              <img class="" src="../assets/silhouette.webp" alt="Ringkasan evaluasi kualitas klaster." decoding="async" loading="lazy">
+            </a>
+            <figcaption>Ringkasan evaluasi kualitas klaster.</figcaption>
+          </figure>
+          <figure>
+            <a href="../assets/clusters.webp" aria-label="Perbesar gambar. Perbandingan hasil reduksi dimensi.">
+              <img class="" src="../assets/clusters.webp" alt="Perbandingan hasil reduksi dimensi." decoding="async" loading="lazy">
+            </a>
+            <figcaption>Perbandingan hasil reduksi dimensi.</figcaption>
+          </figure>
+        </div>
+      </div>
+      <div class="wrap caseend">
+        <a href="../index.html#projects" class="textlink">Kembali ke semua proyek</a>
+      </div>
+    </main>
+    <footer>
+      <div class="wrap foot">
+        <span>Dimas Zahran Wicaksana, S.Stat.</span>
+        <a href="../index.html#profil" class="textlink">Kembali ke profil</a>
+      </div>
+    </footer>
+  </body>
+</html>
