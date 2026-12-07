@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#191a1a">
+    <title>Comparing PCA and UMAP for HDBSCAN — Dimas Zahran Wicaksana</title>
+    <meta name="description" content="Comparing dimensionality reduction methods for mapping pipeline segments.">
+    <link rel="stylesheet" href="../assets/style.css">
+    <script src="../assets/language.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip navigation</a>
+    <header>
+      <div class="wrap nav">
+        <div class="identity">
+          <a class="wordmark" aria-label="Back to profile" href="../index-en.html#profil">dw.</a>
+          <div class="languages" role="group" aria-label="Choose language">
+            <a data-language href="pca-umap.html" lang="id" hreflang="id" aria-label="Bahasa Indonesia" title="Bahasa Indonesia">ID</a>
+            <span aria-hidden="true">|</span>
+            <a data-language href="pca-umap-en.html" lang="en" hreflang="en" aria-label="English" title="English" aria-current="true">EG</a>
+          </div>
+        </div>
+        <nav aria-label="Main navigation">
+          <a class="" href="../index-en.html#profil">Profile</a>
+          <a class="" href="../index-en.html#work">Work experience</a>
+          <a class="" href="../index-en.html#projects">Projects</a>
+          <a class="navcontact" href="../index-en.html#contact">Contact me</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <section class="casehead">
+        <div class="wrap casewrap">
+          <a href="../index-en.html#projects" class="back">All projects</a>
+          <p class="kicker">Universitas Islam Indonesia · Undergraduate thesis</p>
+          <h1>Comparing PCA and UMAP for HDBSCAN</h1>
+          <p class="lead">Comparing dimensionality reduction methods for mapping pipeline segments.</p>
+          <ul class="tags">
+            <li>PCA</li>
+            <li>UMAP</li>
+            <li>HDBSCAN</li>
+          </ul>
+        </div>
+      </section>
+      <div class="wrap casebody">
+        <article>
+          <h2>Project question</h2>
+          <p>Which dimensionality reduction method produces more clearly separated groups when paired with HDBSCAN?</p>
+          <h2>My contribution</h2>
+          <p>I compared PCA and UMAP on 589 observations with 15 variables. After applying HDBSCAN to each reduced dataset, I evaluated cluster quality using the Silhouette Coefficient.</p>
+          <h2>Results</h2>
+          <p>On this dataset, UMAP achieved a Silhouette score of 0.832 and PCA scored 0.662. HDBSCAN applied to the UMAP results identified four groups of segments with distinct characteristics.</p>
+        </article>
+        <div class="gallery">
+          <figure>
+            <a href="../assets/hdbscan.webp" aria-label="Enlarge image. HDBSCAN results for the pipeline sector data.">
+              <img class="" src="../assets/hdbscan.webp" alt="HDBSCAN results for the pipeline sector data." decoding="async" loading="lazy">
+            </a>
+            <figcaption>HDBSCAN results for the pipeline sector data.</figcaption>
+          </figure>
+          <figure>
+            <a href="../assets/silhouette.webp" aria-label="Enlarge image. Summary of cluster quality scores.">
+              <img class="" src="../assets/silhouette.webp" alt="Summary of cluster quality scores." decoding="async" loading="lazy">
+            </a>
+            <figcaption>Summary of cluster quality scores.</figcaption>
+          </figure>
+          <figure>
+            <a href="../assets/clusters.webp" aria-label="Enlarge image. Comparison of dimensionality reduction results.">
+              <img class="" src="../assets/clusters.webp" alt="Comparison of dimensionality reduction results." decoding="async" loading="lazy">
+            </a>
+            <figcaption>Comparison of dimensionality reduction results.</figcaption>
+          </figure>
+        </div>
+      </div>
+      <div class="wrap caseend">
+        <a href="../index-en.html#projects" class="textlink">Back to all projects</a>
+      </div>
+    </main>
+    <footer>
+      <div class="wrap foot">
+        <span>Dimas Zahran Wicaksana, S.Stat.</span>
+        <a href="../index-en.html#profil" class="textlink">Back to profile</a>
+      </div>
+    </footer>
+  </body>
+</html>
